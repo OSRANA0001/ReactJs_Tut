@@ -1,13 +1,12 @@
 // import Buttons, { Print } from "./Day01";
-// import Header from "./header";
-// import Practice from "./Practice";
 // import { MainButton } from "./Day01";
 // import { Fruits } from "./Day01";
 // import { HandleFruit } from "./Day01";
 // import { FPrint } from "./Day01";
 // import DayTwo from "./Day02";
-// import Day03 from "./assets/Day03";
-import Day04 from "./Day04";
+// import Day03 from "./Day03";
+//import Day04 from "./Day04";
+//import Day05 from "./Day05"
 
 // Passing data via variable
 
@@ -57,7 +56,8 @@ return (
     <Day03 >
         <h2>I am text Random op</h2>
     </Day03> */}
-    <Day04/>
+    {/* <Day04/>
+    <Day05/> */}
     
     
   </div>
