@@ -10,6 +10,7 @@
 // import Day06 from "./Day06"
 // import Day07 from "./Day07"
 // import Day08 from "./Day08"
+// import Day09 from "./Day09"
 
 
 // Passing data via variable
@@ -65,6 +66,7 @@ return (
     {/* <Day06/> */}
     {/* <Day07/> */}
     {/* <Day08/> */}
+    {/* <Day09/> */}
     
     
   </div>
