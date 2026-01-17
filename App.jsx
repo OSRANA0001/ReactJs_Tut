@@ -17,6 +17,9 @@
 // import Day13 from "./Day13"
 // import Day14 from "./Day14"
 // import Day15 from "./Day15"
+// import Day16 from "./Day16"
+// import Day17 from "./Day17" ( here also  we can import bootstrap css for styling but already did on main.jsx)
+
 
 
 
@@ -80,6 +83,8 @@ return (
     {/* <Day13/> */}
     {/* <Day14/> */}
     {/* <Day15/> */}
+    {/* <Day16/>
+    <Day17/> */}
     
     
   </div>
