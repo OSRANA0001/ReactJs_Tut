@@ -23,6 +23,7 @@
 // import Day19 from "./Day19"
 // import Day20 from "./Day20"
 // import Day21 from "./Day21"
+// import Day22 from "./Day22"
 
 
 
@@ -93,6 +94,7 @@ return (
     {/* <Day19/> */}
     {/* <Day20/> */}
     {/* <Day21/> */}
+    {/* <Day22/> */}
     
     
   </div>
