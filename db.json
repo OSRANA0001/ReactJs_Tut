@@ -1,0 +1,19 @@
+{
+    "users":[
+        {
+            "name":"Gol D fish",
+            "age":29,
+            "email":"Goldfish@test.com"
+        },
+        {
+            "name":"Magar",
+            "age":90,
+            "email":"Magar@test.com"
+        },
+        {
+            "name":"kachbow",
+            "age":290,
+            "email":"kachbowop@test.com"
+        }
+    ]
+} 
